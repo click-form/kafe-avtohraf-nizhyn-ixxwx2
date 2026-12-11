@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title data-i18n="about_meta_title">Про нас — Кафе "Автограф"</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-container">
+      <a href="index.html" class="brand-name" data-i18n="brand_name">Кафе "Автограф"</a>
+      <nav class="main-nav" id="mainNav">
+        <ul class="nav-list">
+          <li><a href="index.html" data-i18n="nav_home">Головна</a></li>
+          <li><a href="about.html" class="active" data-i18n="nav_about">Про нас</a></li>
+          <li><a href="services.html" data-i18n="nav_services">Меню</a></li>
+          
+          <li><a href="contacts.html" data-i18n="nav_contacts">Контакти</a></li>
+        </ul>
+      <a class="reserve-nav" href="booking.html" data-booking-i18n="0">Бронювання</a></nav>
+      <div class="header-actions">
+        <div class="lang-switch">
+          <button class="lang-current" type="button" aria-haspopup="true" aria-expanded="false">UA</button>
+          <div class="lang-options" hidden>
+            <button data-lang="uk">Українська</button>
+            <button data-lang="ru">Русский</button>
+            <button data-lang="en">English</button>
+          </div>
+        </div>
+        <button class="menu-toggle" aria-label="Меню" aria-expanded="false" aria-controls="mainNav">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="page-main">
+    <div class="container">
+      <header class="page-header">
+        <h1 data-i18n="about_heading">Про заклад</h1>
+        <p class="page-subtitle" data-i18n="about_sub">Факти, відгуки та особливості роботи кафе</p>
+      </header>
+
+      <div class="about-grid">
+        <div class="about-text-block">
+          <h2 data-i18n="about_h2_1">Формат та організація роботи</h2>
+          <p data-i18n="about_p_1">Кафе "Автограф" є популярним пунктом харчування в місті Ніжин. Заклад пропонує відвідувачам повноцінні сніданки, пізні сніданки, обіди та вечері. Гостям доступний широкий вибір страв, закусок, а також десертів і напоїв.</p>
+          <p data-i18n="about_p_2">У закладі діють два основні формати обслуговування: споживання страв безпосередньо в залі або замовлення їжі із собою. Це робить кафе зручним як для розміреного відпочинку в колі друзів або наодинці, так і для швидкого перекусу в дорозі.</p>
+          <p data-i18n="about_p_3">Рейтинг закладу на Google Maps становить 4.2 зірки на основі 235 відгуків. Гості позитивно оцінюють якість обслуговування, асортимент і загальну атмосферу.</p>
+        </div>
+
+        <div class="reviews-editorial-block">
+          <h2 data-i18n="about_reviews_title">Враження відвідувачів</h2>
+          <blockquote class="review-card">
+            <div class="review-stars" aria-label="5 зірок">★★★★★</div>
+            <p data-i18n="rev_1_text">«Щиро дякуємо за чудовий вечір! Дуже сподобалася атмосфера, привітний і уважний персонал, а кухня — просто неймовірна: усе свіже, смачне й красиво подане.»</p>
+            <cite data-i18n="rev_source">Відгук з Google Maps</cite>
+          </blockquote>
+          <blockquote class="review-card">
+            <div class="review-stars" aria-label="5 зірок">★★★★★</div>
+            <p data-i18n="rev_2_text">«Забігла поїсти з дороги і в дорогу. Дуже гарне кафе! Чисто, атмосферно, привітні люди, а головне смачно!»</p>
+            <cite data-i18n="rev_source">Відгук з Google Maps</cite>
+          </blockquote>
+          <blockquote class="review-card">
+            <div class="review-stars" aria-label="5 зірок">★★★★★</div>
+            <p data-i18n="rev_3_text">«Рекомендую усім! Є інтернет, смачні страви, привітний персонал! Приємна атмосфера та гарні спогади. Респект!»</p>
+            <cite data-i18n="rev_source">Відгук з Google Maps</cite>
+          </blockquote>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-container">
+      <p class="footer-address" data-i18n="footer_address">вулиця Шевченка, 11, Ніжин, Чернігівська область, Україна, 16600</p>
+      <p class="footer-copy">&copy; <span id="currentYear">2026</span> Кафе "Автограф".</p>
+    </div>
+  </footer>
+
+  <script src="assets/script.js"></script>
+</body>
+</html>

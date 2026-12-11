@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title data-i18n="menu_meta_title">Меню — Кафе "Автограф"</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-container">
+      <a href="index.html" class="brand-name" data-i18n="brand_name">Кафе "Автограф"</a>
+      <nav class="main-nav" id="mainNav">
+        <ul class="nav-list">
+          <li><a href="index.html" data-i18n="nav_home">Головна</a></li>
+          <li><a href="about.html" data-i18n="nav_about">Про нас</a></li>
+          <li><a href="services.html" class="active" data-i18n="nav_services">Меню</a></li>
+          
+          <li><a href="contacts.html" data-i18n="nav_contacts">Контакти</a></li>
+        </ul>
+      <a class="reserve-nav" href="booking.html" data-booking-i18n="0">Бронювання</a></nav>
+      <div class="header-actions">
+        <div class="lang-switch">
+          <button class="lang-current" type="button" aria-haspopup="true" aria-expanded="false">UA</button>
+          <div class="lang-options" hidden>
+            <button data-lang="uk">Українська</button>
+            <button data-lang="ru">Русский</button>
+            <button data-lang="en">English</button>
+          </div>
+        </div>
+        <button class="menu-toggle" aria-label="Меню" aria-expanded="false" aria-controls="mainNav">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="page-main">
+    <div class="container">
+      <header class="page-header">
+        <h1 data-i18n="menu_heading">Меню та зручності</h1>
+        <p class="page-subtitle" data-i18n="menu_sub">Асортимент страв, напоїв та доступні зручності в закладі</p>
+      </header>
+
+      <div class="menu-section-layout">
+        <div class="menu-notice-box">
+          <h2 data-i18n="menu_status_title">Статус меню в Google Maps</h2>
+          <p data-i18n="menu_status_text">Меню закладу не опубліковане у відкритих джерелах Google Maps у вигляді структурованого каталогу позицій. Ви можете ознайомитися з актуальним профілем закладу безпосередньо на карті.</p>
+          <a href="https://www.google.com/maps/search/?api=1&query=%D0%9A%D0%B0%D1%84%D0%B5%20%22%D0%90%D0%B2%D1%82%D0%BE%D0%B3%D1%80%D0%B0%D1%84%22&query_place_id=ChIJl_5Y9rWdKkERCVWB3fPnuOM" target="_blank" rel="noopener" class="btn btn-primary" data-i18n="btn_gmaps">Відкрити Google Maps</a>
+        </div>
+
+        <div class="amenities-container">
+          <h2 data-i18n="amenities_title">Зручності та пропозиції закладу</h2>
+          <ul class="amenities-grid">
+            <li data-i18n="am_1">Їжа із собою та в закладі</li>
+            <li data-i18n="am_2">Сніданки, пізні сніданки, обіди, вечері</li>
+            <li data-i18n="am_3">Великий вибір чаю та смачна кава</li>
+            <li data-i18n="am_4">Вишукані десерти та закуски</li>
+            <li data-i18n="am_5">Смачні коктейлі, вино, пиво та міцний алкоголь</li>
+            <li data-i18n="am_6">Доступний інтернет та туалет</li>
+            <li data-i18n="am_7">Умови для групового та самостійного відпочинку</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  <section class="google-maps-menu"><h2>Меню</h2><p>Меню не опубліковане в доступних даних Google Maps. Перевірте актуальну картку закладу — позиції та ціни тут не вигадуються.</p><p><a href="https://www.google.com/maps/search/?api=1&amp;query=%D0%9A%D0%B0%D1%84%D0%B5%20%22%D0%90%D0%B2%D1%82%D0%BE%D0%B3%D1%80%D0%B0%D1%84%22&amp;query_place_id=ChIJl_5Y9rWdKkERCVWB3fPnuOM" target="_blank" rel="noopener">Відкрити заклад у Google Maps</a></p></section></main>
+
+  <footer class="site-footer">
+    <div class="container footer-container">
+      <p class="footer-address" data-i18n="footer_address">вулиця Шевченка, 11, Ніжин, Чернігівська область, Україна, 16600</p>
+      <p class="footer-copy">&copy; <span id="currentYear">2026</span> Кафе "Автограф".</p>
+    </div>
+  </footer>
+
+  <script src="assets/script.js"></script>
+</body>
+</html>
